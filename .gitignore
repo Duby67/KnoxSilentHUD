@@ -1,0 +1,19 @@
+# Local game files and generated assets
+/upstream/
+/work/
+/dist/
+/build/
+.gradle/
+*.class
+*.jar
+*.log
+
+# Local editor and agent configuration
+.idea/
+.vscode/
+/.agents/
+/.codex/
+.DS_Store
+Thumbs.db
+.env
+.env.*

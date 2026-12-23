@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">KnoxSilentHUD — hidden voice indicator</title>
+  <rect x="16" y="16" width="480" height="480" rx="100" fill="#222a2a"/>
+  <rect x="22" y="22" width="468" height="468" rx="94" fill="none" stroke="#687775" stroke-width="4"/>
+  <path d="M92 207h66l87-66v230l-87-66H92z" fill="#e0e5df" stroke="#e0e5df" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="none" stroke="#e0e5df" stroke-width="19" stroke-linecap="round">
+    <path d="M279 207a69 69 0 0 1 0 98"/>
+    <path d="M316 169a122 122 0 0 1 0 174"/>
+    <path d="M353 132a175 175 0 0 1 0 248"/>
+  </g>
+  <path d="M125 125l262 262" fill="none" stroke="#222a2a" stroke-width="48" stroke-linecap="round"/>
+  <path d="M125 125l262 262" fill="none" stroke="#c3a36b" stroke-width="25" stroke-linecap="round"/>
+</svg>
