@@ -1,0 +1,10 @@
+name: Ошибка
+description: Ошибка скрытия индикатора или совместимости.
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Как воспроизвести?
+      description: Укажите версию игры, версию мода, режим игры и наблюдаемое поведение.
+    validations:
+      required: true
