@@ -1,0 +1,5 @@
+name=KnoxSilentHUD
+id=KnoxSilentHUD
+versionMin=42.23.0
+description=Hides the overhead VOIP speaking icon.
+pack=KnoxSilentHUD
